@@ -89,10 +89,10 @@ anelo_pueblo,Añelo Pueblo,2026-12-19T14:00,0.0,0.1,18.9,27.3,5.6,False
 anelo_pueblo,Añelo Pueblo,2026-12-19T15:00,0.0,0.099,18.7,28.3,6.2,False
 anelo_pueblo,Añelo Pueblo,2026-12-19T16:00,0.0,0.099,18.7,29.0,4.1,False
 anelo_pueblo,Añelo Pueblo,2026-12-19T17:00,0.0,0.098,18.5,29.1,6.4,False
-anelo_pueblo,Añelo Pueblo,2026-12-19T18:00,0.0,0.098,18.5,28.8,7.8,True
-anelo_pueblo,Añelo Pueblo,2026-12-19T19:00,0.0,0.098,18.5,29.2,7.2,True
-anelo_pueblo,Añelo Pueblo,2026-12-19T20:00,0.0,0.098,18.5,28.6,28.0,True
-anelo_pueblo,Añelo Pueblo,2026-12-19T21:00,0.0,0.098,18.5,26.0,29.4,True
+anelo_pueblo,Añelo Pueblo,2026-12-19T18:00,0.0,0.098,18.5,28.8,7.8,False
+anelo_pueblo,Añelo Pueblo,2026-12-19T19:00,0.0,0.098,18.5,29.2,7.2,False
+anelo_pueblo,Añelo Pueblo,2026-12-19T20:00,0.0,0.098,18.5,28.6,28.0,False
+anelo_pueblo,Añelo Pueblo,2026-12-19T21:00,0.0,0.098,18.5,26.0,29.4,False
 anelo_pueblo,Añelo Pueblo,2026-12-19T22:00,0.0,0.098,18.5,23.9,29.7,True
 anelo_pueblo,Añelo Pueblo,2026-12-19T23:00,0.0,0.098,18.5,22.8,25.1,True
 anelo_pueblo,Añelo Pueblo,2026-12-20T00:00,0.0,0.098,18.5,21.9,18.6,True
@@ -233,10 +233,10 @@ acceso_meseta,Acceso Meseta,2026-12-19T14:00,0.0,0.096,18.1,27.1,9.4,False
 acceso_meseta,Acceso Meseta,2026-12-19T15:00,0.0,0.095,17.9,27.8,6.8,False
 acceso_meseta,Acceso Meseta,2026-12-19T16:00,0.0,0.094,17.7,28.8,4.0,False
 acceso_meseta,Acceso Meseta,2026-12-19T17:00,0.0,0.094,17.7,28.9,8.0,False
-acceso_meseta,Acceso Meseta,2026-12-19T18:00,0.0,0.094,17.7,28.3,7.9,True
-acceso_meseta,Acceso Meseta,2026-12-19T19:00,0.0,0.094,17.7,28.4,6.7,True
-acceso_meseta,Acceso Meseta,2026-12-19T20:00,0.0,0.094,17.7,28.8,25.6,True
-acceso_meseta,Acceso Meseta,2026-12-19T21:00,0.0,0.094,17.7,25.9,31.1,True
+acceso_meseta,Acceso Meseta,2026-12-19T18:00,0.0,0.094,17.7,28.3,7.9,False
+acceso_meseta,Acceso Meseta,2026-12-19T19:00,0.0,0.094,17.7,28.4,6.7,False
+acceso_meseta,Acceso Meseta,2026-12-19T20:00,0.0,0.094,17.7,28.8,25.6,False
+acceso_meseta,Acceso Meseta,2026-12-19T21:00,0.0,0.094,17.7,25.9,31.1,False
 acceso_meseta,Acceso Meseta,2026-12-19T22:00,0.0,0.094,17.7,23.5,32.2,True
 acceso_meseta,Acceso Meseta,2026-12-19T23:00,0.0,0.094,17.7,22.1,29.6,True
 acceso_meseta,Acceso Meseta,2026-12-20T00:00,0.0,0.094,17.7,21.4,20.9,True
@@ -377,10 +377,10 @@ tratayen_sur,Tratayén / Sector Sur,2026-12-19T14:00,0.0,0.109,20.6,25.9,10.6,Fa
 tratayen_sur,Tratayén / Sector Sur,2026-12-19T15:00,0.0,0.108,20.4,27.1,6.7,False
 tratayen_sur,Tratayén / Sector Sur,2026-12-19T16:00,0.0,0.107,20.2,28.0,7.9,False
 tratayen_sur,Tratayén / Sector Sur,2026-12-19T17:00,0.0,0.106,20.0,28.7,12.5,False
-tratayen_sur,Tratayén / Sector Sur,2026-12-19T18:00,0.0,0.106,20.0,28.7,13.2,True
-tratayen_sur,Tratayén / Sector Sur,2026-12-19T19:00,0.0,0.106,20.0,28.8,16.0,True
-tratayen_sur,Tratayén / Sector Sur,2026-12-19T20:00,0.0,0.105,19.8,28.1,16.7,True
-tratayen_sur,Tratayén / Sector Sur,2026-12-19T21:00,0.0,0.105,19.8,26.2,25.9,True
+tratayen_sur,Tratayén / Sector Sur,2026-12-19T18:00,0.0,0.106,20.0,28.7,13.2,False
+tratayen_sur,Tratayén / Sector Sur,2026-12-19T19:00,0.0,0.106,20.0,28.8,16.0,False
+tratayen_sur,Tratayén / Sector Sur,2026-12-19T20:00,0.0,0.105,19.8,28.1,16.7,False
+tratayen_sur,Tratayén / Sector Sur,2026-12-19T21:00,0.0,0.105,19.8,26.2,25.9,False
 tratayen_sur,Tratayén / Sector Sur,2026-12-19T22:00,0.0,0.105,19.8,24.9,20.7,True
 tratayen_sur,Tratayén / Sector Sur,2026-12-19T23:00,0.0,0.105,19.8,23.7,14.8,True
 tratayen_sur,Tratayén / Sector Sur,2026-12-20T00:00,0.0,0.105,19.8,22.4,16.6,True
